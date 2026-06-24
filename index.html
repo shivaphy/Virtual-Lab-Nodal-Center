@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JCE Virtual Labs Nodal Centre Presentation</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for premium look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .slide-transition {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0d9488 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-bg {
+            background: radial-gradient(circle at 10% 20%, rgba(30, 58, 138, 0.05) 0%, rgba(13, 148, 136, 0.02) 90.1%);
+        }
+        .custom-shadow {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.03), 0 5px 15px rgba(0, 0, 0, 0.02);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col justify-between overflow-hidden gradient-bg">
+
+    <!-- Top Brand Header -->
+    <header class="w-full px-8 py-4 bg-white/70 backdrop-blur-md border-b border-slate-100 flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <div class="bg-gradient-to-r from-blue-900 to-teal-700 text-white p-2.5 rounded-xl font-heading font-extrabold text-xl tracking-wider shadow-sm">JCE</div>
+            <div>
+                <h1 class="text-xs font-bold uppercase tracking-wider text-slate-400">Executive HOD Briefing</h1>
+                <p class="text-sm font-bold text-slate-700">Virtual Labs Nodal Centre EoI 2026</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="text-xs bg-teal-100 text-teal-800 font-bold px-3 py-1.5 rounded-full uppercase tracking-wider flex items-center gap-1.5 shadow-sm">
+                <i class="fa-solid fa-graduation-cap animate-bounce"></i> MoE Govt of India Initiative
+            </span>
+            <span class="text-xs text-slate-400 font-semibold bg-slate-100 px-2.5 py-1.5 rounded-lg">Ref: EOI 2026 (5).pdf</span>
+        </div>
+    </header>
+
+    <!-- Main Slide Stage -->
+    <main class="flex-grow flex items-center justify-center p-6 relative w-full max-w-7xl mx-auto overflow-hidden">
+        
+        <!-- Slide 1: Welcome / Big Hook -->
+        <div id="slide-0" class="slide-transition absolute inset-0 opacity-0 pointer-events-none flex flex-col justify-center px-8 md:px-16 overflow-y-auto py-4">
+            <div class="max-w-4xl space-y-3.5 my-auto">
+                <span class="bg-blue-100 text-blue-900 text-[10px] md:text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-lg inline-block shadow-sm">INSTITUTIONAL EVOLUTION</span>
+                <h2 class="font-heading font-extrabold text-2xl md:text-4xl lg:text-5xl text-blue-950 leading-tight">
+                    Establishing a National Tech Node at <span class="text-gradient">JCE Belagavi</span>
+                </h2>
+                <p class="text-xs md:text-sm lg:text-base text-slate-600 leading-relaxed max-w-3xl">
+                    We have submitted JCE's official Expression of Interest (EoI 2026) to set up an in-house **Virtual Labs Nodal Centre (NC)** in partnership with IITs. Let's explore how this elevates our pedagogy and streamlines audits.
+                </p>
+
+                <div class="grid sm:grid-cols-2 gap-3 bg-white/60 backdrop-blur border border-slate-200/50 p-3.5 rounded-2xl max-w-3xl custom-shadow">
+                    <div class="flex gap-2.5">
+                        <div class="text-teal-600 text-xl pt-0.5"><i class="fa-solid fa-globe animate-pulse"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-xs">Official National Portal</h4>
+                            <p class="text-[11px] text-slate-500 leading-normal">Hosted at <a href="https://www.vlab.co.in" target="_blank" class="text-teal-700 hover:text-teal-900 underline font-semibold">www.vlab.co.in</a>, providing unified access to premier simulations.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-2.5 border-t sm:border-t-0 sm:border-l border-slate-200/60 pt-2.5 sm:pt-0 sm:pl-3.5">
+                        <div class="text-blue-900 text-xl pt-0.5"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-xs">NMEICT Significance</h4>
+                            <p class="text-[11px] text-slate-500 leading-normal">An MoE initiative under NMEICT to democratize lab access across India, providing high-quality experiential learning 24/7.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 md:gap-8 items-center border-t border-slate-200/80 pt-3.5">
+                    <div class="flex items-center gap-2.5">
+                        <div class="bg-blue-100 text-blue-900 p-2 rounded-xl"><i class="fa-solid fa-user-tie text-base"></i></div>
+                        <div>
+                            <p class="text-[9px] text-slate-400 uppercase tracking-widest font-semibold">Nodal Coordinator</p>
+                            <p class="text-xs md:text-sm font-bold text-slate-800">Dr. Shivkumar M. A. (HOD Physics)</p>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block h-6 w-px bg-slate-200"></div>
+                    <div class="flex items-center gap-2.5">
+                        <div class="bg-teal-100 text-teal-950 p-2 rounded-xl"><i class="fa-solid fa-calendar text-base"></i></div>
+                        <div>
+                            <p class="text-[9px] text-slate-400 uppercase tracking-widest font-semibold">Target Launch</p>
+                            <p class="text-xs md:text-sm font-bold text-slate-800">Academic Year 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Accreditation & Metrics -->
+        <div id="slide-1" class="slide-transition absolute inset-0 opacity-0 pointer-events-none flex flex-col justify-center px-8 md:px-16">
+            <div class="w-full">
+                <span class="text-teal-600 font-extrabold text-xs tracking-widest uppercase mb-2 block">STRATEGIC ALIGNMENT</span>
+                <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-blue-950 mb-6">Unlocking Top Scores in NBA & NAAC Audits</h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-white p-6 rounded-2xl custom-shadow border border-slate-100/80 flex gap-4 hover:border-blue-500/30 transition-all duration-300">
+                        <div class="bg-blue-50 text-blue-900 p-4 rounded-xl h-fit"><i class="fa-solid fa-award text-2xl"></i></div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-800 mb-2">Direct NBA Alignment (Criteria 3 & 5)</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Directly documents modern active learning methodologies, ICT tool integration, and specialized self-learning resources for student performance catalogs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl custom-shadow border border-slate-100/80 flex gap-4 hover:border-teal-500/30 transition-all duration-300">
+                        <div class="bg-teal-50 text-teal-600 p-4 rounded-xl h-fit"><i class="fa-solid fa-graduation-cap text-2xl"></i></div>
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-800 mb-2">NAAC Boost (Criterion 4.4 & 2.3.2)</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Enhances IT Infrastructure evaluations and the proactive deployment of digital learning repositories backed by the Government of India.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-blue-50/50 border border-blue-100 p-4 rounded-xl text-xs text-blue-900 flex items-center gap-2 max-w-3xl">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span><strong>Accreditation Tip:</strong> This Nodal Centre provides automated student execution logs, offering audit teams solid proof of active remedial and self-paced programs.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Reach by the Numbers -->
+        <div id="slide-2" class="slide-transition absolute inset-0 opacity-0 pointer-events-none flex flex-col justify-center px-8 md:px-16">
+            <div class="w-full">
+                <span class="text-teal-600 font-extrabold text-xs tracking-widest uppercase mb-2 block">JCE DEMOGRAPHICS</span>
+                <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-blue-950 mb-6">Scaling Across Our Complete Campus Footprint</h2>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Total Student Counter Card with dynamic anims -->
+                    <div class="bg-white p-6 rounded-2xl custom-shadow border border-slate-100 text-center flex flex-col justify-center relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-50/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-1">Target Student Users</span>
+                        <div class="text-5xl md:text-6xl font-extrabold text-blue-950 font-heading my-2" id="counter-students">0</div>
+                        <span class="text-xs font-medium text-slate-500">Across Core & IT Programs</span>
+                    </div>
+
+                    <!-- Faculty Counter Card -->
+                    <div class="bg-white p-6 rounded-2xl custom-shadow border border-slate-100 text-center flex flex-col justify-center relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-gradient-to-br from-teal-50/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-1">Syllabus-Aligned Faculty</span>
+                        <div class="text-5xl md:text-6xl font-extrabold text-teal-600 font-heading my-2" id="counter-faculty">0</div>
+                        <span class="text-xs font-medium text-slate-500">Mentors & Syllabus Guides</span>
+                    </div>
+
+                    <!-- Compact Data Grid -->
+                    <div class="bg-white p-4 rounded-2xl custom-shadow border border-slate-100 flex flex-col justify-between">
+                        <span class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2 block text-left">Branch Allocation Breakdown</span>
+                        <div class="text-xs space-y-2 text-left">
+                            <div class="flex justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-semibold text-slate-700">ECE & EE:</span>
+                                <span class="text-slate-600">796 Students | 34 Faculty</span>
+                            </div>
+                            <div class="flex justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-semibold text-slate-700">CSE/AIML:</span>
+                                <span class="text-slate-600">684 Students | 15 Faculty</span>
+                            </div>
+                            <div class="flex justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-semibold text-slate-700">Applied Sci (1st Yr B.E):</span>
+                                <span class="text-slate-600">481 Students | 14 Faculty</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="font-semibold text-slate-700">MCA & MBA:</span>
+                                <span class="text-slate-600">367 Students | 15 Faculty</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Interactive Syllabus Mapper (WOW Moment) -->
+        <div id="slide-3" class="slide-transition absolute inset-0 opacity-0 pointer-events-none flex flex-col justify-center px-8 md:px-16">
+            <div class="w-full">
+                <span class="text-teal-600 font-extrabold text-xs tracking-widest uppercase mb-1 block">WOW INTERACTIVE TOOL</span>
+                <h2 class="font-heading font-extrabold text-3xl text-blue-950 mb-3">Live VTU Syllabus-to-Simulation Mapper</h2>
+                <p class="text-slate-500 text-sm mb-4">Select your branch below to demonstrate the instant curriculum pairing for standard VTU modules:</p>
+                
+                <div class="grid md:grid-cols-12 gap-6 bg-white p-5 rounded-2xl border border-slate-100 custom-shadow">
+                    <!-- Selector -->
+                    <div class="md:col-span-4 space-y-4 border-r border-slate-100 pr-4">
+                        <label class="block text-xs font-bold uppercase text-slate-400 tracking-wider">Select Department</label>
+                        <select id="branch-mapper-select" onchange="runSyllabusMapping()" class="w-full bg-slate-50 border border-slate-200 text-slate-800 font-semibold p-3 rounded-xl focus:ring-2 focus:ring-teal-500 focus:outline-none transition-all cursor-pointer">
+                            <option value="physics">First-Year Applied Physics</option>
+                            <option value="ece">Electronics & Communication</option>
+                            <option value="cse">Computer Science / AIML / MCA</option>
+                            <option value="mech">Mechanical / Civil</option>
+                        </select>
+                        <div class="bg-blue-50 p-4 rounded-xl text-xs text-blue-800 space-y-2">
+                            <p class="font-bold"><i class="fa-solid fa-arrows-spin mr-1"></i> Blended Calibration</p>
+                            <p class="leading-relaxed">Syllabus champions will finalize custom templates corresponding directly to core laboratory code layouts.</p>
+                        </div>
+                    </div>
+
+                    <!-- Mapped Display -->
+                    <div class="md:col-span-8 flex flex-col justify-center">
+                        <div class="text-xs font-bold uppercase text-teal-600 tracking-wider mb-2">Instant Virtual Lab Pairings</div>
+                        <div id="syllabus-mapping-results" class="space-y-3 max-h-[220px] overflow-y-auto pr-2">
+                            <!-- Populated dynamically via Javascript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Roadmap / HOD Action Steps -->
+        <div id="slide-4" class="slide-transition absolute inset-0 opacity-0 pointer-events-none flex flex-col justify-center px-8 md:px-16">
+            <div class="w-full">
+                <span class="text-teal-600 font-extrabold text-xs tracking-widest uppercase mb-2 block">THE CALL TO ACTION</span>
+                <h2 class="font-heading font-extrabold text-3xl md:text-4xl text-blue-950 mb-6">Strategic Rollout Blueprint for HODs</h2>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-2xl custom-shadow border border-slate-100">
+                        <h3 class="font-heading font-bold text-lg text-slate-800 mb-4 flex items-center gap-2">
+                            <span class="bg-amber-100 text-amber-800 px-2.5 py-1 text-xs rounded-lg font-extrabold">STEP 1</span>
+                            Faculty Champion Nominations
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Please designate **one proactive, technologically driven faculty guide** from each department to serve as the branch representative this Friday.
+                        </p>
+                        <div class="bg-slate-50 p-4 rounded-xl text-xs space-y-2">
+                            <p class="font-semibold text-slate-700">What they will map next week:</p>
+                            <div class="flex items-center gap-2"><i class="fa-regular fa-square-check text-teal-600"></i> Match university core code logs to MoE links</div>
+                            <div class="flex items-center gap-2"><i class="fa-regular fa-square-check text-teal-600"></i> Setup student profiles & test timelines</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl custom-shadow border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-800 mb-4 flex items-center gap-2">
+                                <span class="bg-emerald-100 text-emerald-800 px-2.5 py-1 text-xs rounded-lg font-extrabold">STEP 2</span>
+                                Interactive Checklist Setup
+                            </h3>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer p-2.5 hover:bg-slate-50 rounded-xl transition-all">
+                                    <input type="checkbox" checked class="w-4 h-4 text-teal-600 border-slate-300 rounded focus:ring-teal-500">
+                                    <span class="text-xs font-semibold text-slate-700">Formal EOI Document Submission Complete</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-2.5 hover:bg-slate-50 rounded-xl transition-all">
+                                    <input type="checkbox" id="check-step-2" class="w-4 h-4 text-teal-600 border-slate-300 rounded focus:ring-teal-500" onchange="toggleRoadmapNotice()">
+                                    <span class="text-xs font-semibold text-slate-700">Nominate Departmental Champion</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-2.5 hover:bg-slate-50 rounded-xl transition-all">
+                                    <input type="checkbox" id="check-step-3" class="w-4 h-4 text-teal-600 border-slate-300 rounded focus:ring-teal-500" onchange="toggleRoadmapNotice()">
+                                    <span class="text-xs font-semibold text-slate-700">Syllabus-to-Simulation Handover Completed</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="roadmap-toast" class="hidden mt-4 p-3 bg-teal-50 border border-teal-200 text-teal-900 rounded-xl text-xs font-bold text-center animate-pulse">
+                            🎉 Outstanding! Moving closer to our Academic Year 2026 launch.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Toast Notification (Self-Contained alerts) -->
+    <div id="custom-toast" class="fixed top-6 right-6 z-50 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg transform translate-x-80 transition-transform duration-300 flex items-center gap-2">
+        <i class="fa-solid fa-bell text-teal-400"></i>
+        <span id="custom-toast-msg">Action Recorded!</span>
+    </div>
+
+    <!-- Footer Controller Panel -->
+    <footer class="w-full bg-white border-t border-slate-100 py-5 px-8 z-10">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            
+            <!-- Slide Navigation Counter -->
+            <div class="flex items-center gap-3">
+                <span id="nav-prev" onclick="navigateSlide(-1)" class="w-10 h-10 rounded-full border border-slate-200 hover:border-slate-300 flex items-center justify-center text-slate-500 hover:text-slate-700 cursor-pointer transition-all">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </span>
+                <span id="slide-indicator" class="text-sm font-bold text-slate-600 w-28 text-center">Slide 1 of 5</span>
+                <span id="nav-next" onclick="navigateSlide(1)" class="w-10 h-10 rounded-full border border-slate-200 hover:border-slate-300 flex items-center justify-center text-slate-500 hover:text-slate-700 cursor-pointer transition-all">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </span>
+            </div>
+
+            <!-- Global Slide Progress Bar -->
+            <div class="flex-grow max-w-lg hidden md:block mx-8">
+                <div class="h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div id="slide-progress" class="h-full bg-gradient-to-r from-blue-950 via-blue-900 to-teal-500 slide-transition" style="width: 20%;"></div>
+                </div>
+            </div>
+
+            <!-- Slide Jumper / Jump Links Dropdown (WOW Element) -->
+            <div class="flex items-center gap-4">
+                <div class="relative">
+                    <select id="slide-jumper" onchange="jumpToSelectedSlide(this.value)" class="text-xs font-bold text-slate-500 border border-slate-200 rounded-lg p-2 focus:ring-1 focus:ring-teal-500 focus:outline-none bg-white cursor-pointer">
+                        <option value="0">1. Welcome & Hook</option>
+                        <option value="1">2. Accreditation Impact</option>
+                        <option value="2">3. Demographics</option>
+                        <option value="3">4. Syllabus Mapper Tool</option>
+                        <option value="4">5. Roadmap & Next Steps</option>
+                    </select>
+                </div>
+                <div class="flex items-center gap-1.5 text-slate-400 text-xs font-semibold uppercase">
+                    <span class="bg-slate-100 px-2 py-1 rounded border border-slate-200">←</span>
+                    <span class="bg-slate-100 px-2 py-1 rounded border border-slate-200">→</span>
+                    <span class="hidden lg:inline">Keyboard Support</span>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Interactive Engine Script -->
+    <script>
+        let currentSlide = 0;
+        const totalSlides = 5;
+
+        // VTU Syllabus Mapping Database
+        const syllabusDb = {
+            physics: [
+                { code: "22PHYS12", vtuTopic: "Laser & Fiber Optics basic parameters", moeLab: "Laser Optics Virtual Lab (IIT Kharagpur)", expNode: "Numerical Aperture Calibration" },
+                { code: "22PHYS12", vtuTopic: "Elasticity properties (Young's Modulus)", moeLab: "Basic Sciences Virtual Lab (Amrita)", expNode: "Cantilever bending coefficient" },
+                { code: "22PHYS12", vtuTopic: "Fermi Energy of materials", moeLab: "Solid State Physics Lab (IIT Delhi)", expNode: "Energy Gap measurements" }
+            ],
+            ece: [
+                { code: "22ECE23", vtuTopic: "Characteristics of Zener Diode", moeLab: "Analog Electronics Lab (IIT Kharagpur)", expNode: "Forward & Reverse VI Curves" },
+                { code: "22ECE23", vtuTopic: "Feedback Amplifiers (Common Emitter)", moeLab: "Electronic Devices Lab (IIT Bombay)", expNode: "Frequency Response Analyzer" },
+                { code: "22ECE32", vtuTopic: "Amplitude & Frequency Modulation", moeLab: "Communication Systems Lab (IIT Guwahati)", expNode: "AM Generation & Envelope Detection" }
+            ],
+            cse: [
+                { code: "22CS32", vtuTopic: "Stack & Queue operations", moeLab: "Data Structures Virtual Lab (IIT Delhi)", expNode: "Linked List Visualization Nodes" },
+                { code: "22CS44", vtuTopic: "Shortest Path Routing algorithms", moeLab: "Computer Networks Lab (IIT Bombay)", expNode: "Dijkstra Routing sandboxed execution" },
+                { code: "22CS51", vtuTopic: "Supervised Classification algorithms", moeLab: "Machine Learning Lab (IIT Kharagpur)", expNode: "Decision Tree simulation dashboard" }
+            ],
+            mech: [
+                { code: "22ME13", vtuTopic: "Stress-Strain distribution analysis", moeLab: "Strength of Materials Lab (IIT Bombay)", expNode: "Tension testing of Mild Steel" },
+                { code: "22ME24", vtuTopic: "Viscosity coefficient of lubricating oils", moeLab: "Fluid Mechanics Lab (IIT Kharagpur)", expNode: "Redwood Viscometer calibrations" },
+                { code: "22CE31", vtuTopic: "Compressive strength of bricks/concrete", moeLab: "Basic Civil Engineering Lab (IIT Bombay)", expNode: "Compression testing system models" }
+            ]
+        };
+
+        // Initialize Syllabus Mapping Demonstration
+        function runSyllabusMapping() {
+            const selectEl = document.getElementById('branch-mapper-select');
+            const targetResults = document.getElementById('syllabus-mapping-results');
+            const val = selectEl.value;
+
+            const selectedList = syllabusDb[val] || [];
+            targetResults.innerHTML = '';
+
+            selectedList.forEach((item, index) => {
+                const card = document.createElement('div');
+                card.className = "p-3 bg-slate-50 border border-slate-100 rounded-xl flex justify-between items-center transition-all hover:bg-slate-100/80 duration-200 animate-slide-in";
+                card.style.animationDelay = `${index * 100}ms`;
+                card.innerHTML = `
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-blue-100 text-blue-900 text-[10px] px-2 py-0.5 rounded font-extrabold uppercase font-mono">${item.code}</span>
+                            <h4 class="font-bold text-slate-800 text-xs">${item.vtuTopic}</h4>
+                        </div>
+                        <p class="text-[11px] text-slate-500"><i class="fa-solid fa-circle-nodes text-teal-600 mr-1"></i> ${item.moeLab}</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-1 rounded-md font-bold uppercase tracking-wider">${item.expNode}</span>
+                    </div>
+                `;
+                targetResults.appendChild(card);
+            });
+            showToast("Curriculum mapping updated for " + val.toUpperCase());
+        }
+
+        // Animated Metric Counters for WOW demographic load
+        function animateCounters() {
+            animateNumberValue("counter-students", 0, 2651, 1500);
+            animateNumberValue("counter-faculty", 0, 105, 1500);
+        }
+
+        function animateNumberValue(id, start, end, duration) {
+            const obj = document.getElementById(id);
+            if (!obj) return;
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                obj.innerHTML = Math.floor(progress * (end - start) + start);
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                } else {
+                    obj.innerHTML = end.toLocaleString(); // finalized output formatting
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        // Roadmap state tracking
+        function toggleRoadmapNotice() {
+            const step2 = document.getElementById('check-step-2').checked;
+            const step3 = document.getElementById('check-step-3').checked;
+            const toast = document.getElementById('roadmap-toast');
+
+            if (step2 && step3) {
+                toast.classList.remove('hidden');
+                showToast("Accreditation milestone achieved! 🚀");
+            } else {
+                toast.classList.add('hidden');
+            }
+        }
+
+        // Custom notification alerts
+        function showToast(msg) {
+            const el = document.getElementById('custom-toast');
+            document.getElementById('custom-toast-msg').innerText = msg;
+            el.classList.remove('translate-x-80');
+            setTimeout(() => {
+                el.classList.add('translate-x-80');
+            }, 2500);
+        }
+
+        // Global Slide Navigation Engine
+        function updateSlide() {
+            for (let i = 0; i < totalSlides; i++) {
+                const el = document.getElementById(`slide-${i}`);
+                if (el) {
+                    if (i === currentSlide) {
+                        el.classList.add('opacity-100');
+                        el.classList.remove('opacity-0', 'pointer-events-none');
+                    } else {
+                        el.classList.remove('opacity-100');
+                        el.classList.add('opacity-0', 'pointer-events-none');
+                    }
+                }
+            }
+
+            // Update controllers
+            document.getElementById('slide-indicator').innerText = `Slide ${currentSlide + 1} of ${totalSlides}`;
+            document.getElementById('slide-progress').style.width = `${((currentSlide + 1) / totalSlides) * 100}%`;
+            document.getElementById('slide-jumper').value = currentSlide;
+            
+            // Navigate parameters opacity check
+            document.getElementById('nav-prev').style.opacity = currentSlide === 0 ? '0.3' : '1';
+            document.getElementById('nav-prev').style.pointerEvents = currentSlide === 0 ? 'none' : 'auto';
+            document.getElementById('nav-next').style.opacity = currentSlide === totalSlides - 1 ? '0.3' : '1';
+            document.getElementById('nav-next').style.pointerEvents = currentSlide === totalSlides - 1 ? 'none' : 'auto';
+
+            // Trigger slide actions
+            if (currentSlide === 2) {
+                animateCounters();
+            }
+            if (currentSlide === 3) {
+                runSyllabusMapping();
+            }
+        }
+
+        function navigateSlide(direction) {
+            currentSlide = Math.min(Math.max(currentSlide + direction, 0), totalSlides - 1);
+            updateSlide();
+        }
+
+        function jumpToSelectedSlide(slideIndex) {
+            currentSlide = parseInt(slideIndex);
+            updateSlide();
+        }
+
+        // Global keyboard listeners
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' && currentSlide < totalSlides - 1) navigateSlide(1);
+            if (e.key === 'ArrowLeft' && currentSlide > 0) navigateSlide(-1);
+        });
+
+        // Initialize presentation on window load
+        window.onload = function() {
+            updateSlide();
+        }
+    </script>
+</body>
+</html>
